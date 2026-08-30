@@ -1,0 +1,11 @@
+{
+    "geode": "4.5.0",
+    "gd": {
+        "android": "2.2081"
+    },
+    "id": "dav.fps-bypass",
+    "name": "DAV FPS Bypass",
+    "version": "v1.0.0",
+    "developer": "DAV",
+    "description": "DAV FPS Bypass for Geometry Dash 2.2081 Android."
+}
